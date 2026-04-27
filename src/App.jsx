@@ -5,6 +5,7 @@ import LandingPage from './pages/LandingPage';
 import LoginPage from './pages/LoginPage';
 import AdminDashboard from './pages/AdminDashboard';
 import StudentDashboard from './pages/StudentDashboard';
+import MyPerformancePage from './pages/MyPerformancePage';
 import StudentManagement from './pages/StudentManagement';
 import AssessmentsPage from './pages/AssessmentsPage';
 import ReportsPage from './pages/ReportsPage';
@@ -70,6 +71,11 @@ function App() {
             <Route path="/student" element={
               <ProtectedRoute allowedRole="STUDENT">
                 <StudentDashboard />
+              </ProtectedRoute>
+            } />
+            <Route path="/my-performance" element={
+              <ProtectedRoute allowedRole="STUDENT">
+                <MyPerformancePage />
               </ProtectedRoute>
             } />
             
